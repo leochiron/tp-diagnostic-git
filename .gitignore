@@ -1,0 +1,11 @@
+﻿*.log
+debug.log
+*.tmp
+temp/
+build/
+dist/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+# Intentionally NOT ignoring config.txt to simulate a leaked secret
